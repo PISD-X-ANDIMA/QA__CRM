@@ -20,7 +20,7 @@
    </GlobalVariableEntity>
    <GlobalVariableEntity>
       <description></description>
-      <initValue>'https://andima-crm-git-week9-deviden.vercel.app'</initValue>
+      <initValue>'https://andima-crm-bersatu-67.vercel.app/'</initValue>
       <name>url</name>
       <protected>false</protected>
       <valueType>STRING</valueType>
