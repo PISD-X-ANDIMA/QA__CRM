@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>detail_berhasil</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>db74c1bd-8d3f-40e3-9ef5-48f5002b77f7</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>37392897-a6ac-436f-8244-fbdfde126f7c</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'cipta'</defaultValue>
+      <description></description>
+      <id>37392897-a6ac-436f-8244-fbdfde126f7c</id>
+      <masked>false</masked>
+      <name>search</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>export_pdf</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0a91f7bf-3c67-4179-bdad-666715b7365b</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b6246824-2eef-455d-8261-3a8d31097f08</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'cipta'</defaultValue>
+      <description></description>
+      <id>b6246824-2eef-455d-8261-3a8d31097f08</id>
+      <masked>false</masked>
+      <name>search</name>
+   </variable>
+</TestCaseEntity>

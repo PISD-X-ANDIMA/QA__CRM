@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>summarylebihkata_gagal</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f53b548f-5e7f-424d-88b6-184d9c672e83</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>2bc8a84b-ca48-44c1-b370-6636610f235d</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Pada hari ini, dilakukan diskusi dengan Pak Rangga selaku perwakilan pelanggan terkait perubahan lokasi pengiriman barang yang sebelumnya telah dijadwalkan menuju alamat tujuan awal. Berdasarkan hasil pembicaraan, pelanggan menyampaikan permintaan untuk mengganti alamat pengiriman ke Bandung karena terdapat perubahan kebutuhan penerimaan barang. Tim Sales Executive kemudian melakukan konfirmasi mengenai alamat lengkap, nama penerima, nomor telepon, serta ketersediaan pihak penerima di lokasi baru. Perubahan alamat tersebut akan diteruskan kepada tim operasional dan pihak ekspedisi untuk dilakukan penyesuaian pada dokumen pengiriman. Pelanggan juga meminta agar informasi terbaru segera diperbarui sehingga tidak terjadi kesalahan pengiriman, keterlambatan, maupun kendala saat barang tiba di lokasi tujuan.'</defaultValue>
+      <description></description>
+      <id>2bc8a84b-ca48-44c1-b370-6636610f235d</id>
+      <masked>false</masked>
+      <name>summary</name>
+   </variable>
+</TestCaseEntity>

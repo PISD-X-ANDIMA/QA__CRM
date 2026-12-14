@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>noteslebihkata_gagal</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>aafb8119-db21-4e60-9bd4-8c7be2b950ed</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>8639189d-cd11-4e1f-b9aa-3e9bb7d0ec97</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Diskusi bersama Pak Rangga terkait kendala operasional pada proses pengiriman barang, khususnya adanya perubahan lokasi pengiriman dari Bandung ke Jakarta. Perubahan tersebut menyebabkan perlunya penyesuaian koordinasi antara pihak terkait agar proses pengiriman tetap berjalan sesuai kebutuhan pelanggan. Selain itu, dibahas pula dampak perubahan alamat terhadap jadwal pengiriman, kesiapan armada, serta pembaruan informasi pada sistem. Tim akan melakukan koordinasi lebih lanjut untuk memastikan lokasi tujuan sudah sesuai dan tidak terjadi kesalahan pengiriman.'</defaultValue>
+      <description></description>
+      <id>8639189d-cd11-4e1f-b9aa-3e9bb7d0ec97</id>
+      <masked>false</masked>
+      <name>notes</name>
+   </variable>
+</TestCaseEntity>

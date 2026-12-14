@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>textarea_Discussion with Mr. Hendra (DSV) regard</name>
+   <tag></tag>
+   <elementGuidId>629b68c8-ec88-4c7b-8dd7-946df557d6d9</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//textarea</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>textarea</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@placeholder = 'Discussion with Mr. Hendra (DSV) regarding container schedule confirmation at Gate 3 Priok. Requires fast physical verification and customs clearance assistance to prevent demurrage fines.']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>textarea</value>
+      <webElementGuid>948f8d80-becb-43c1-9317-1a337199ccc9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>rows</name>
+      <type>Main</type>
+      <value>3</value>
+      <webElementGuid>f1923a0a-acec-43e1-9740-0234c492af20</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>maxlength</name>
+      <type>Main</type>
+      <value>2600</value>
+      <webElementGuid>51f6fb21-320f-4a0d-86ac-a9c9d75ab195</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Discussion with Mr. Hendra (DSV) regarding container schedule confirmation at Gate 3 Priok. Requires fast physical verification and customs clearance assistance to prevent demurrage fines.</value>
+      <webElementGuid>4470e69f-9224-4d42-935d-ce4a5ab24962</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full bg-[#f8fafc] border rounded-xl p-3.5 text-xs font-normal text-slate-800 leading-relaxed outline-none shadow-2xs transition-colors resize-none placeholder:text-slate-400 border-slate-200 focus:border-blue-500 focus:bg-white</value>
+      <webElementGuid>ba101bca-21b1-44c1-abc8-63939676382e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-5a938f125518f76798d64b825f293547</value>
+      <webElementGuid>5ca3618c-2398-4954-8fe6-5c87196c1186</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//textarea</value>
+      <webElementGuid>3cc3833c-a22f-4518-bc96-8a03ce6731c4</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//textarea</value>
+      <webElementGuid>fcaec9c0-ef4c-4d56-b2b9-1201db4ca5da</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//textarea[@placeholder = 'Discussion with Mr. Hendra (DSV) regarding container schedule confirmation at Gate 3 Priok. Requires fast physical verification and customs clearance assistance to prevent demurrage fines.']</value>
+      <webElementGuid>d6641ba9-2ba8-43aa-993f-774790e92b49</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

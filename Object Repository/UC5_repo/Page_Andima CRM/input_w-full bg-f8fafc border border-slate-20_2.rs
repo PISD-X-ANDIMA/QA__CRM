@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_w-full bg-f8fafc border border-slate-20_2</name>
+   <tag></tag>
+   <elementGuidId>bcdd749a-5746-4003-8e08-bc95d7d680f3</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@value = 'aurel@andima.co.id']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[value=&quot;aurel\@andima\.co\.id&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>5298a8bc-08b1-440d-99b8-9ddca46e9d50</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full bg-[#f8fafc] border border-slate-200/90 rounded-2xl px-3.5 py-2.5 text-xs text-slate-700 outline-none cursor-not-allowed</value>
+      <webElementGuid>93f29959-1105-4aa9-b68f-6010a6b19fcd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>a88c8def-4d0a-43a9-86de-728eb80b4249</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>value</name>
+      <type>Main</type>
+      <value>aurel@andima.co.id</value>
+      <webElementGuid>9ca5fd74-43ef-4a4c-9b59-5a0456e7a6eb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-219dfe7e8eb7ff4a5f072c708f91ad14</value>
+      <webElementGuid>0802255e-68cd-4189-b2a1-e636c2453ed2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@value = 'aurel@andima.co.id']</value>
+      <webElementGuid>67f31c88-1dab-4018-a88c-c27402bc7772</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@value = 'aurel@andima.co.id']</value>
+      <webElementGuid>6b06ad4a-faf6-48de-9da7-a84ca7101f32</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'text']</value>
+      <webElementGuid>a74ef930-fe3d-4973-b3bf-ae1c0859f510</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_w-full bg-f8fafc border border-slate-20</name>
+   <tag></tag>
+   <elementGuidId>7e0b4de5-1e3a-47f8-93b4-1ca73c92c58c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' font-mono ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.font-mono</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>1f977fe9-4ca6-4ea9-a7dc-1fa5b9b71436</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full bg-[#f8fafc] border border-slate-200/90 rounded-2xl px-4 py-2.5 text-xs font-semibold text-slate-700 outline-none pr-10 cursor-not-allowed font-mono</value>
+      <webElementGuid>c3912a2d-df64-40ff-aceb-a7c83f4b0623</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>9b743786-d087-4a95-bcdb-ca56cd88d464</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>value</name>
+      <type>Main</type>
+      <value>COM-FA-005</value>
+      <webElementGuid>7a56ae99-6d41-487b-95c3-1caf07761f94</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-85506fee6011e4f8a872f3e495d353fe</value>
+      <webElementGuid>446abfb2-f290-4fa7-b1e9-770c191de276</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' font-mono ')]</value>
+      <webElementGuid>b6900aea-9fd5-489f-8cd7-a65d2ce70f46</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' font-mono ')]</value>
+      <webElementGuid>3c5de78d-e875-43a0-95c9-3a00a4fbbdd9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'text']</value>
+      <webElementGuid>9ee7125f-431b-471c-af1d-aea8bfdd3732</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

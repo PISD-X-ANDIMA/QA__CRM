@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_ActiveREADY</name>
+   <tag></tag>
+   <elementGuidId>fc2b7e0c-5328-413d-8f8e-c5bc4e82554a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'button' and (text() = 'ActiveREADY' or . = 'ActiveREADY')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.transition-all.justify-between:nth-child(1)</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' transition-all ') and contains(concat(' ', normalize-space(@class), ' '), ' justify-between ') and (position() = 1)]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>fc8a4a43-9113-4718-820e-2bc9449d820a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>68f6ad5d-7dd7-4a8a-af73-24897626263a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>flex items-center justify-between p-3.5 rounded-2xl border-2 transition-all cursor-pointer border-slate-200/90 bg-white hover:border-slate-300</value>
+      <webElementGuid>119c5cfc-2acd-423e-8fb0-30ae195c22b2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>ActiveREADY</value>
+      <webElementGuid>8033c374-1401-4725-9fa6-4bc1e0b9fa50</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-495fcd0a2d5b1fcda4320d93b956759d</value>
+      <webElementGuid>72e142ab-0828-4e7f-a12c-f3278d8ddf98</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' transition-all ') and contains(concat(' ', normalize-space(@class), ' '), ' justify-between ') and (position() = 1)]</value>
+      <webElementGuid>d1deb623-5662-4040-a5dc-c53115bcc0f3</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' transition-all ') and contains(concat(' ', normalize-space(@class), ' '), ' justify-between ') and (position() = 1)]</value>
+      <webElementGuid>d378f33c-79d9-4d73-bfbc-70e971846bbe</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = 'ActiveREADY' or . = 'ActiveREADY')]</value>
+      <webElementGuid>d5f1249a-5346-4071-9a13-b02fcc604131</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
