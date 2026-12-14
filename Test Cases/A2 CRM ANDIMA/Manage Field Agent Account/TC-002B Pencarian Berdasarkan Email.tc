@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-002B Pencarian Berdasarkan Email</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5773a2f4-799b-442d-a807-42ab857cc04c</testCaseGuid>
+</TestCaseEntity>

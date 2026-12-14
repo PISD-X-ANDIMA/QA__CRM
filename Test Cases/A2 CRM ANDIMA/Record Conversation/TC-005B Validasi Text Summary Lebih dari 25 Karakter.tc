@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-005B Validasi Text Summary Lebih dari 25 Karakter</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d78eb2ab-89fd-4e22-9255-6bf96a699236</testCaseGuid>
+</TestCaseEntity>

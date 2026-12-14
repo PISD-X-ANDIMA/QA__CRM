@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_PT AYUTRANS UTAMA (CUST-001)</name>
+   <tag></tag>
+   <elementGuidId>cbb02583-a34d-40df-98b1-bc440ddb0b10</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@type='button' and contains(., 'PT AYUTRANS UTAMA (CUST-001)')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>07d2c450-03ce-4dd4-955f-9e40730456f6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>2b18ef69-ad3d-4965-b822-82c3818072f7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full bg-[#f8fafc] border border-slate-200 hover:border-slate-300 rounded-xl px-4 py-3 flex items-center justify-between text-xs font-semibold text-slate-800 shadow-2xs transition-colors cursor-pointer</value>
+      <webElementGuid>2bf7cfa2-50e4-414a-8d00-d542cf3ab59c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>PT AYUTRANS UTAMA (CUST-001)</value>
+      <webElementGuid>fd33293a-af42-473d-aab7-770a9ba95da6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;min-h-full antialiased poppins_b4787f78-module__-ZA9vG__variable font-sans&quot;]/body[@class=&quot;poppins_b4787f78-module__-ZA9vG__className min-h-full flex flex-col overflow-x-clip font-sans&quot;]/div[@class=&quot;min-h-screen bg-slate-50/50&quot;]/div[@class=&quot;min-w-0 transition-[padding] duration-300 ease-in-out lg:pl-[260px]&quot;]/main[@class=&quot;min-w-0 overflow-x-clip px-3 py-4 sm:px-6 sm:py-6 lg:px-10 lg:py-8 pb-12 lg:pb-8&quot;]/div[@class=&quot;py-2&quot;]/div[@class=&quot;w-full pb-10&quot;]/div[@class=&quot;fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/40 backdrop-blur-xs animate-in fade-in&quot;]/div[@class=&quot;bg-white rounded-3xl shadow-2xl border border-slate-200/90 w-full max-w-[540px] overflow-hidden flex flex-col max-h-[94vh]&quot;]/form[@class=&quot;px-4 sm:px-7 py-5 overflow-y-auto space-y-4 flex-1 text-xs&quot;]/div[@class=&quot;relative&quot;]/button[@class=&quot;w-full bg-[#f8fafc] border border-slate-200 hover:border-slate-300 rounded-xl px-4 py-3 flex items-center justify-between text-xs font-semibold text-slate-800 shadow-2xs transition-colors cursor-pointer&quot;]</value>
+      <webElementGuid>f72fa992-0f23-4bc9-8b01-b58c7d1276f7</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//button[@type='button'])[31]</value>
+      <webElementGuid>0b59e7a4-55bb-4ee9-8356-89003250bc21</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='*'])[1]/following::button[1]</value>
+      <webElementGuid>329d49c1-094c-4b0b-9a1f-501b845e3cf7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='PT AYUTRANS UTAMA (CUST-001)'])[2]/preceding::button[1]</value>
+      <webElementGuid>94e123dc-2524-4943-826c-cf45f329dbca</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//form/div/button</value>
+      <webElementGuid>8adba219-69dd-4a04-b992-97f3f5db84fb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = 'PT AYUTRANS UTAMA (CUST-001)' or . = 'PT AYUTRANS UTAMA (CUST-001)')]</value>
+      <webElementGuid>843f0e15-e65d-49b7-bb24-b5047666c9f2</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

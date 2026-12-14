@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-002D Pencarian dengan keyword yang tidak ditemukan</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7a12b61e-fef9-413d-9584-778578aabb2f</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input search keyword</name>
+   <tag></tag>
+   <elementGuidId>a30b8408-5bfc-4a12-b5e9-03dcc79078a9</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@placeholder = 'Agent ID, Email, or Field Agent' and @type = 'text']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>e1506f08-4274-472f-aab3-7e98186c4a5b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>maxlength</name>
+      <type>Main</type>
+      <value>100</value>
+      <webElementGuid>238aeb4e-de46-4954-898d-29b8d7fbdc6a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Agent ID, Email, or Field Agent</value>
+      <webElementGuid>3181f776-61d2-4f2a-8686-79990d344312</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>h-10 w-full bg-[#f4f6fa] border border-slate-200/70 rounded-xl pl-8 sm:pl-9 pr-3 sm:pr-4 text-xs text-slate-800 placeholder:text-slate-400 outline-none focus:bg-white focus:border-blue-400 transition-colors</value>
+      <webElementGuid>120cf046-6d51-471d-bb77-30ae9b8c70e7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>c6e42222-0ce6-494f-bdf0-e595e276eb55</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;min-h-full antialiased poppins_b4787f78-module__-ZA9vG__variable font-sans&quot;]/body[@class=&quot;poppins_b4787f78-module__-ZA9vG__className min-h-full flex flex-col overflow-x-clip font-sans&quot;]/div[@class=&quot;min-h-screen bg-slate-50/50&quot;]/div[@class=&quot;min-w-0 transition-[padding] duration-300 ease-in-out lg:pl-[260px]&quot;]/main[@class=&quot;min-w-0 overflow-x-clip px-3 py-4 sm:px-6 sm:py-6 lg:px-10 lg:py-8 pb-12 lg:pb-8&quot;]/div[@class=&quot;w-full pb-12&quot;]/div[@class=&quot;bg-white border border-slate-200/90 rounded-2xl p-2.5 sm:p-3 sm:px-4 shadow-2xs flex flex-wrap items-center gap-2 sm:gap-3 mb-6&quot;]/div[@class=&quot;relative w-full sm:w-auto sm:min-w-[150px] sm:flex-1&quot;]/input[@class=&quot;h-10 w-full bg-[#f4f6fa] border border-slate-200/70 rounded-xl pl-8 sm:pl-9 pr-3 sm:pr-4 text-xs text-slate-800 placeholder:text-slate-400 outline-none focus:bg-white focus:border-blue-400 transition-colors&quot;]</value>
+      <webElementGuid>f838f358-bcb9-4f81-85fa-aa80a54c9293</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//input[@value='']</value>
+      <webElementGuid>46ac877a-9cd8-48ed-b6a3-0807d5659008</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//input</value>
+      <webElementGuid>f9466007-0915-4524-9807-fde6d36e08c3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@placeholder = 'Agent ID, Email, or Field Agent' and @type = 'text']</value>
+      <webElementGuid>86aa1f45-790a-4863-b056-0eeb05db0e71</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-002A Pencarian Berdasarkan Agent ID</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>22c9d169-e57d-47ba-a46b-30532ee42124</testCaseGuid>
+</TestCaseEntity>

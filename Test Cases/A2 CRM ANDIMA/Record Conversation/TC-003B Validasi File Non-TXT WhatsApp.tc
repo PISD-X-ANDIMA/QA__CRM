@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-003B Validasi File Non-TXT WhatsApp</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>02cfbf35-1e0a-4e2e-9edc-ec3e140f6c0e</testCaseGuid>
+</TestCaseEntity>

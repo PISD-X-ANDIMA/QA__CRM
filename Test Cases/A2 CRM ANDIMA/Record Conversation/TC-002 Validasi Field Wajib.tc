@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-002 Validasi Field Wajib</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5226ae78-687d-401e-bbea-96ba180b6d16</testCaseGuid>
+</TestCaseEntity>

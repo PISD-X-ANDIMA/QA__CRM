@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-004A Upload file DOCX pada Meeting Document</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>039ac546-bfae-40a0-84bb-8c139d6436c8</testCaseGuid>
+</TestCaseEntity>

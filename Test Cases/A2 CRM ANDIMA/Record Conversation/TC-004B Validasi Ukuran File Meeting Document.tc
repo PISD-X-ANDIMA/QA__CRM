@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-004B Validasi Ukuran File Meeting Document</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7a037967-31b8-470a-ac66-7ec1514622a1</testCaseGuid>
+</TestCaseEntity>

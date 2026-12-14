@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>dropdown_Select_Active</name>
+   <tag></tag>
+   <elementGuidId>06fda0c1-5b51-4e4c-a49e-7b7548d65351</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='ACCOUNT STATUS'])[1]/following::span[1]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>span.text-xs.font-bold.text-slate-900</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>6a442d63-de67-4520-a9f8-1a7ce255b2ff</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>text-xs font-bold text-slate-900</value>
+      <webElementGuid>9ecc8d54-3288-40f1-99b6-f297c8a4b5d8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Active</value>
+      <webElementGuid>e82c6f67-4a94-40f5-abf0-74cf90a32a41</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;min-h-full antialiased poppins_b4787f78-module__-ZA9vG__variable font-sans&quot;]/body[@class=&quot;poppins_b4787f78-module__-ZA9vG__className min-h-full flex flex-col overflow-x-clip font-sans&quot;]/div[@class=&quot;min-h-screen bg-slate-50/50&quot;]/div[@class=&quot;min-w-0 transition-[padding] duration-300 ease-in-out lg:pl-[260px]&quot;]/main[@class=&quot;min-w-0 overflow-x-clip px-3 py-4 sm:px-6 sm:py-6 lg:px-10 lg:py-8 pb-12 lg:pb-8&quot;]/div[@class=&quot;w-full pb-12&quot;]/div[@class=&quot;fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/40 backdrop-blur-xs animate-in fade-in&quot;]/div[@class=&quot;bg-white rounded-3xl shadow-2xl border border-slate-200/90 w-full max-w-[540px] max-h-[92vh] overflow-y-auto p-4 sm:p-6 space-y-4 animate-in zoom-in-95 duration-150&quot;]/form[@class=&quot;space-y-4&quot;]/div[5]/div[@class=&quot;grid grid-cols-1 sm:grid-cols-2 gap-3&quot;]/button[@class=&quot;flex items-center justify-between p-3.5 rounded-2xl border-2 transition-all cursor-pointer border-[#2563eb] bg-white shadow-2xs&quot;]/div[@class=&quot;flex items-center gap-2.5&quot;]/span[@class=&quot;text-xs font-bold text-slate-900&quot;]</value>
+      <webElementGuid>ccf3b9a4-6844-4e86-b74e-bbdd42a78a32</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='ACCOUNT STATUS'])[1]/following::span[1]</value>
+      <webElementGuid>2ccc24a0-0c81-46d9-aa33-bb880ab86ba0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='*'])[4]/following::span[1]</value>
+      <webElementGuid>0ed18cba-f006-4b1b-a483-eb1f6104e1c2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='READY'])[1]/preceding::span[1]</value>
+      <webElementGuid>2b362dd6-63b3-4bd4-86ff-6b78a2e3f23e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Inactive'])[3]/preceding::span[2]</value>
+      <webElementGuid>956572d4-c313-4d1e-b836-c336b56e0815</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div/button/div/span</value>
+      <webElementGuid>0381b7a6-4d7d-46b5-a529-23f91edd0309</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Active' or . = 'Active')]</value>
+      <webElementGuid>87a46d89-b002-4f35-ae03-640052846f6f</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

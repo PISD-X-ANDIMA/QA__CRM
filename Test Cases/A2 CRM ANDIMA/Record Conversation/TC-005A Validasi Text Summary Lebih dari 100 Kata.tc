@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-005A Validasi Text Summary Lebih dari 100 Kata</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d5e4e6c1-409c-4830-bf85-986b3f28753e</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-003A Upload file .txt pada WhatsApp</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6c026d99-c65c-4188-8256-1bf85a9bad8d</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-002C Pencarian Berdasarkan Field Agent Name</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0f9e2cbc-a0be-4a70-8db0-40709707fa43</testCaseGuid>
+</TestCaseEntity>

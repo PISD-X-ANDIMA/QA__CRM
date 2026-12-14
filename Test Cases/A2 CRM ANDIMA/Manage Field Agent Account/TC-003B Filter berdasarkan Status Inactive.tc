@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-003B Filter berdasarkan Status Inactive</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3114ae7f-609a-4e8f-a4a3-baf6b4757755</testCaseGuid>
+</TestCaseEntity>
