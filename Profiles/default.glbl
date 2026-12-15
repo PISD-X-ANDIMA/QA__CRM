@@ -6,118 +6,36 @@
    <defaultProfile>true</defaultProfile>
    <GlobalVariableEntity>
       <description></description>
-<<<<<<< HEAD
-      <initValue>'https://andima-crm-bersatu-67.vercel.app/'</initValue>
-      <name>url</name>
+      <initValue>'https://pisd-andima.vercel.app/'</initValue>
+      <name>url_andima</name>
       <protected>false</protected>
       <valueType>STRING</valueType>
    </GlobalVariableEntity>
    <GlobalVariableEntity>
       <description></description>
       <initValue>'samuelse@andima.co.id'</initValue>
-      <name>email</name>
+      <name>se_email_samuel</name>
       <protected>false</protected>
       <valueType>STRING</valueType>
    </GlobalVariableEntity>
    <GlobalVariableEntity>
       <description></description>
       <initValue>'samuel123!'</initValue>
-      <name>password</name>
+      <name>se_password_samuel</name>
       <protected>false</protected>
       <valueType>STRING</valueType>
    </GlobalVariableEntity>
    <GlobalVariableEntity>
       <description></description>
-      <initValue>'C:\\Users\\ACER\\Downloads\\conversation.txt'</initValue>
-      <name>file</name>
-=======
-      <initValue>'samuelse@andima.co.id'</initValue>
-      <name>emailLogin</name>
+      <initValue>'kentson.thio@andima.co.id'</initValue>
+      <name>mgr_email_kentson</name>
       <protected>false</protected>
       <valueType>STRING</valueType>
    </GlobalVariableEntity>
    <GlobalVariableEntity>
       <description></description>
-      <initValue>'samuel123!'</initValue>
-      <name>pwlogin</name>
-      <protected>false</protected>
-      <valueType>STRING</valueType>
-   </GlobalVariableEntity>
-   <GlobalVariableEntity>
-      <description></description>
-      <initValue>'https://andima-crm-bersatu-67.vercel.app/'</initValue>
-      <name>url</name>
-      <protected>false</protected>
-      <valueType>STRING</valueType>
-   </GlobalVariableEntity>
-   <GlobalVariableEntity>
-      <description></description>
-      <initValue>'aurel@andima.co.id'</initValue>
-      <name>searchemail</name>
-      <protected>false</protected>
-      <valueType>STRING</valueType>
-   </GlobalVariableEntity>
-   <GlobalVariableEntity>
-      <description></description>
-      <initValue>'COM-FA-005'</initValue>
-      <name>agentID</name>
-      <protected>false</protected>
-      <valueType>STRING</valueType>
-   </GlobalVariableEntity>
-   <GlobalVariableEntity>
-      <description></description>
-      <initValue>'Aurelia Vodenza'</initValue>
-      <name>searchnamaAgent</name>
-      <protected>false</protected>
-      <valueType>STRING</valueType>
-   </GlobalVariableEntity>
-   <GlobalVariableEntity>
-      <description></description>
-      <initValue>'COM-FA-005'</initValue>
-      <name>searchID</name>
-      <protected>false</protected>
-      <valueType>STRING</valueType>
-   </GlobalVariableEntity>
-   <GlobalVariableEntity>
-      <description></description>
-      <initValue>'Inactive'</initValue>
-      <name>accountStatus</name>
-      <protected>false</protected>
-      <valueType>STRING</valueType>
-   </GlobalVariableEntity>
-   <GlobalVariableEntity>
-      <description></description>
-      <initValue>'Active'</initValue>
-      <name>statusTujuan</name>
-      <protected>false</protected>
-      <valueType>STRING</valueType>
-   </GlobalVariableEntity>
-   <GlobalVariableEntity>
-      <description></description>
-      <initValue>'HEHE'</initValue>
-      <name>searchwrongkeyword</name>
-      <protected>false</protected>
-      <valueType>STRING</valueType>
-   </GlobalVariableEntity>
-   <GlobalVariableEntity>
-      <description></description>
-      <initValue>'Follow up terkait jadwal sudah beres.'</initValue>
-      <name>textsumvalid</name>
-      <protected>false</protected>
-      <valueType>STRING</valueType>
-   </GlobalVariableEntity>
-   <GlobalVariableEntity>
-      <description></description>
-      <initValue>'Pada tanggal tersebut, Sales Executive melakukan komunikasi dengan pihak pelanggan untuk membahas perkembangan kerja sama dan kebutuhan layanan perusahaan. Percakapan berlangsung melalui WhatsApp dan melibatkan perwakilan pelanggan. Pelanggan menyampaikan bahwa proses pengiriman barang masih perlu dipantau karena terdapat beberapa informasi yang belum sesuai dengan kesepakatan awal. Sales Executive kemudian meminta penjelasan lebih lanjut mengenai kendala yang dialami, termasuk waktu kejadian, lokasi tujuan, serta dokumen pendukung yang tersedia. Pelanggan menjelaskan bahwa barang telah dikirim ke alamat yang berbeda sehingga proses penerimaan belum dapat diselesaikan. Kondisi tersebut menimbulkan ketidaknyamanan dan membutuhkan tindak lanjut dari pihak perusahaan. Sales Executive mencatat seluruh informasi penting, mengonfirmasi kembali kronologi kejadian, serta memastikan bahwa data yang disampaikan telah dipahami dengan benar. Sales Executive menyampaikan bahwa informasi akan diteruskan kepada tim terkait untuk ditinjau lebih lanjut.'</initValue>
-      <name>textsumjumlebih</name>
-      <protected>false</protected>
-      <valueType>STRING</valueType>
-   </GlobalVariableEntity>
-   <GlobalVariableEntity>
-      <description></description>
-      <initValue>'mempertanggungjawabkankakak'</initValue>
-      <name>textsumcharlebih</name>
->>>>>>> branch 'CRM_QA_A1' of https://github.com/pratisthanatalie/Andima-CRM-Katalon-Testing.git
+      <initValue>'kentson123!'</initValue>
+      <name>mgr_password_kentson</name>
       <protected>false</protected>
       <valueType>STRING</valueType>
    </GlobalVariableEntity>
