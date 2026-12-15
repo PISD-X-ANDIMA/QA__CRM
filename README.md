@@ -3,7 +3,7 @@
 Repositori QA untuk modul Field Agent (UC-A3-001 s.d. UC-A3-010, TC1–TC50).
 
 - Web yang diuji: https://andima-crm-bersatu-67.vercel.app (retest 13 Desember 2026)
-- Penyusun: Ni Putu Nesa Aryani Dewi, Kadek Suargita
+- Penyusun: Ni Putu Nesa Aryani Dewi, Kadek Suwargita Gadistya Candrakasih
 
 ## Isi
 
