@@ -19,7 +19,7 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-RunConfiguration.setWebDriverPreferencesProperty('args', ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream'])
+RunConfiguration.setWebDriverPreferencesProperty('args', ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', '--use-file-for-fake-video-capture=' + RunConfiguration.getProjectDir() + '/Include/files/kamera_uajy.mjpeg'])
 WebUI.openBrowser('')
 WebUI.maximizeWindow()
 WebUI.navigateToUrl(url + '/login')
