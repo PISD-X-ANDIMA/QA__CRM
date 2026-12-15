@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC-A3-007 Field Agent Dashboard (KPI, Donut Chart, Recent Jobs, Skeleton) | Skenario 4: BF → A3 | Expected: Pindah ke halaman terkait | Ref: FR-A3-002, FR-A3-003, FR-A3-004, FR-A3-001.9 s.d. FR-A3-001.11, TR-A3-001</description>
+   <name>TC34_Tautan navigasi cepat</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ae6ea9ba-81e4-4094-ae7b-086833bd8411</testCaseGuid>
+   <variable>
+      <defaultValue>'https://andima-crm-bersatu-67.vercel.app'</defaultValue>
+      <description></description>
+      <id>f96492a3-e7e2-4cf2-9f94-bc1897fa83ed</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria@andima.co.id'</defaultValue>
+      <description></description>
+      <id>8ac9e6c5-5a55-4833-90b2-a0eb8eeac04b</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria321*!'</defaultValue>
+      <description></description>
+      <id>9b6deb88-3035-4373-bfa9-fe7f5a0d336e</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'TC34'</defaultValue>
+      <description></description>
+      <id>11c77228-1216-403f-9837-abe6ba6ac6d4</id>
+      <masked>false</masked>
+      <name>tcId</name>
+   </variable>
+   <variable>
+      <defaultValue>[['View reports', 'tab=history'], ['Escalate issue', 'tab=tasks'], ['View all in My Task', 'tab=tasks']]</defaultValue>
+      <description></description>
+      <id>2940d063-0b14-4767-8a7b-036adaf6eb04</id>
+      <masked>false</masked>
+      <name>links</name>
+   </variable>
+</TestCaseEntity>

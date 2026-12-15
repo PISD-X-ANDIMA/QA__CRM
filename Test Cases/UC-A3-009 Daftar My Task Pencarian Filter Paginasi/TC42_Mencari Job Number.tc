@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC-A3-009 Daftar My Task: Pencarian, Filter Tab Status, dan Paginasi | Skenario 2: BF → A1 | Expected: Hanya baris yang cocok yang tampil | Ref: FR-A3-005 (FR-A3-005.1 s.d. FR-A3-005.6), TR-A3-002</description>
+   <name>TC42_Mencari Job Number</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>bae0b302-3b89-49f2-9304-fcfc2689b2e5</testCaseGuid>
+   <variable>
+      <defaultValue>'https://andima-crm-bersatu-67.vercel.app'</defaultValue>
+      <description></description>
+      <id>9b79af92-a36f-42a2-aef3-518b186e0e99</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria@andima.co.id'</defaultValue>
+      <description></description>
+      <id>b045719b-918c-4fa0-855d-e893ed5783ab</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria321*!'</defaultValue>
+      <description></description>
+      <id>8cf80766-7418-4bb7-a10c-0ee7114e3a20</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'TC42'</defaultValue>
+      <description></description>
+      <id>ea7b0828-860a-4fcd-9a66-438d61baf3e2</id>
+      <masked>false</masked>
+      <name>tcId</name>
+   </variable>
+   <variable>
+      <defaultValue>'job-2611-0019'</defaultValue>
+      <description></description>
+      <id>456039ac-c465-4e14-a0c3-028d42c211f4</id>
+      <masked>false</masked>
+      <name>keyword</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC-A3-001 Memulai Tugas dan Memilih Data Referensi Pekerjaan | Skenario 4: BF → E2 | Expected: Origin tidak bisa diketik, nilai tetap | Ref: FR-A3-005 (FR-A3-005.2, FR-A3-005.7 s.d. FR-A3-005.9), TR-A3-002, TR-A3-003</description>
+   <name>TC4_Mengetik pada atribut terkunci</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>405d7d07-b2d9-4915-9f2b-be9f508a93da</testCaseGuid>
+   <variable>
+      <defaultValue>'https://andima-crm-bersatu-67.vercel.app'</defaultValue>
+      <description></description>
+      <id>fa52a9ae-8746-4605-9982-8cdf5b36a68d</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria@andima.co.id'</defaultValue>
+      <description></description>
+      <id>024a92f4-9fd3-492e-8191-e970b82e734e</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria321*!'</defaultValue>
+      <description></description>
+      <id>ded91d14-8b6c-4c01-8f42-9d06c0e68a8d</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'TC4'</defaultValue>
+      <description></description>
+      <id>40d6d2eb-e955-4802-b65f-382b9dd09741</id>
+      <masked>false</masked>
+      <name>tcId</name>
+   </variable>
+   <variable>
+      <defaultValue>'JOB-2612-0004'</defaultValue>
+      <description></description>
+      <id>12493774-d209-4a84-8174-33ca70fb69d9</id>
+      <masked>false</masked>
+      <name>jobNumber</name>
+   </variable>
+   <variable>
+      <defaultValue>' Ketik Manual'</defaultValue>
+      <description></description>
+      <id>ca33f2a2-6a1e-4425-8741-b910cfe82cc9</id>
+      <masked>false</masked>
+      <name>typedValue</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC-A3-008 Field Reports dan Worksheet Read-Only | Skenario 5: BF → E1 | Expected: Tidak ada kontrol ubah/hapus | Ref: FR-A3-009 (FR-A3-009.1 s.d. FR-A3-009.6), TR-A3-007</description>
+   <name>TC40_Mengubah laporan selesai</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2ad1f18b-1ba0-4455-b35a-4d572acfa462</testCaseGuid>
+   <variable>
+      <defaultValue>'https://andima-crm-bersatu-67.vercel.app'</defaultValue>
+      <description></description>
+      <id>4386b8bc-dfec-4a51-9d34-7540900682e1</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria@andima.co.id'</defaultValue>
+      <description></description>
+      <id>c6ef39a9-b7d7-4a72-b6e7-cea4a6d6e107</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria321*!'</defaultValue>
+      <description></description>
+      <id>8ab92322-3091-44d9-afe7-c8c0d271d941</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'TC40'</defaultValue>
+      <description></description>
+      <id>e81a39e2-dd08-4276-829e-ab0971e1b901</id>
+      <masked>false</masked>
+      <name>tcId</name>
+   </variable>
+</TestCaseEntity>

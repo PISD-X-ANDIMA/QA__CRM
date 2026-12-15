@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC-A3-001 Memulai Tugas dan Memilih Data Referensi Pekerjaan | Skenario 5: BF → A2 | Expected: Semua opsi milik 1 Sales Executive yang sama | Ref: FR-A3-005 (FR-A3-005.2, FR-A3-005.7 s.d. FR-A3-005.9), TR-A3-002, TR-A3-003</description>
+   <name>TC5_Memeriksa daftar opsi dropdown</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>eed7621a-dae4-4c9b-960a-e941e03432d3</testCaseGuid>
+   <variable>
+      <defaultValue>'https://andima-crm-bersatu-67.vercel.app'</defaultValue>
+      <description></description>
+      <id>3100d6c5-4214-4530-beb0-f5c8ee28a3f8</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria@andima.co.id'</defaultValue>
+      <description></description>
+      <id>ba1a347e-21ff-4ee8-8785-8bf40621f1f9</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria321*!'</defaultValue>
+      <description></description>
+      <id>0aed2b2d-5486-4fd8-adf0-c4a20d535940</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'TC5'</defaultValue>
+      <description></description>
+      <id>374fc8c3-a57a-461d-9de8-a77e8def9b05</id>
+      <masked>false</masked>
+      <name>tcId</name>
+   </variable>
+   <variable>
+      <defaultValue>'JOB-2612-0004'</defaultValue>
+      <description></description>
+      <id>066a1e40-71e4-4126-96f3-db69039d119f</id>
+      <masked>false</masked>
+      <name>jobNumber</name>
+   </variable>
+   <variable>
+      <defaultValue>['PT CEVA AIR OCEAN INDONESIA', 'CV Multi Jasa Gacor', 'PT Borneo Sentosa Cargo', 'PT AYUTRANS UTAMA']</defaultValue>
+      <description></description>
+      <id>4c0ed165-781d-483b-a1b5-168a453f4b5b</id>
+      <masked>false</masked>
+      <name>companies</name>
+   </variable>
+   <variable>
+      <defaultValue>'Zefanya Christian Sutjahja'</defaultValue>
+      <description></description>
+      <id>e99eb473-fb0b-4713-9408-64fde88b56da</id>
+      <masked>false</masked>
+      <name>salesExecutive</name>
+   </variable>
+</TestCaseEntity>

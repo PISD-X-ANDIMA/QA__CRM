@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC-A3-007 Field Agent Dashboard (KPI, Donut Chart, Recent Jobs, Skeleton) | Skenario 5: BF → A4 | Expected: Skeleton tampil lalu diganti data | Ref: FR-A3-002, FR-A3-003, FR-A3-004, FR-A3-001.9 s.d. FR-A3-001.11, TR-A3-001</description>
+   <name>TC35_Skeleton loading saat refresh</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>833dc533-2275-40bd-a69c-aeb59e801049</testCaseGuid>
+   <variable>
+      <defaultValue>'https://andima-crm-bersatu-67.vercel.app'</defaultValue>
+      <description></description>
+      <id>d20343e5-c613-4662-a993-7655b744a042</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria@andima.co.id'</defaultValue>
+      <description></description>
+      <id>09fa2f11-e588-48db-94b4-aff20ef9a791</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria321*!'</defaultValue>
+      <description></description>
+      <id>bf2628bf-ac47-4fe3-8d8f-fd643ff96e39</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'TC35'</defaultValue>
+      <description></description>
+      <id>c73d54dd-556e-4c8d-9b1b-e765304a3bc0</id>
+      <masked>false</masked>
+      <name>tcId</name>
+   </variable>
+</TestCaseEntity>

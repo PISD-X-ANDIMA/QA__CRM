@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC-A3-001 Memulai Tugas dan Memilih Data Referensi Pekerjaan | Skenario 2: BF → E1 | Expected: Tetap di Step 1, dropdown ditandai wajib | Ref: FR-A3-005 (FR-A3-005.2, FR-A3-005.7 s.d. FR-A3-005.9), TR-A3-002, TR-A3-003</description>
+   <name>TC2_Opsi dropdown belum dipilih</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e0aee84f-891a-491f-a060-4cf3cdb23fdd</testCaseGuid>
+   <variable>
+      <defaultValue>'https://andima-crm-bersatu-67.vercel.app'</defaultValue>
+      <description></description>
+      <id>7efe483d-f73a-46b6-9644-e81e100f1fbe</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria@andima.co.id'</defaultValue>
+      <description></description>
+      <id>1d41b713-a2da-434f-b2fa-b6c28a781801</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria321*!'</defaultValue>
+      <description></description>
+      <id>a4f91434-b540-4e01-879c-8c2299b0c1a2</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'TC2'</defaultValue>
+      <description></description>
+      <id>46b14da0-5fc3-4bb8-b4ab-270da83f3f6e</id>
+      <masked>false</masked>
+      <name>tcId</name>
+   </variable>
+   <variable>
+      <defaultValue>'JOB-2612-0004'</defaultValue>
+      <description></description>
+      <id>7ae28482-6135-4c9f-9046-319454f655c6</id>
+      <masked>false</masked>
+      <name>jobNumber</name>
+   </variable>
+   <variable>
+      <defaultValue>'PT Andalas Mitra Kargoh'</defaultValue>
+      <description></description>
+      <id>8093468d-7d38-4b58-b6af-d892331da36e</id>
+      <masked>false</masked>
+      <name>company</name>
+   </variable>
+   <variable>
+      <defaultValue>'12'</defaultValue>
+      <description></description>
+      <id>27eca34f-71e6-4da9-8736-7fad2c67dbcc</id>
+      <masked>false</masked>
+      <name>pieces</name>
+   </variable>
+   <variable>
+      <defaultValue>'245.5'</defaultValue>
+      <description></description>
+      <id>1add2cf0-5874-455a-b63a-9f346082eb67</id>
+      <masked>false</masked>
+      <name>weight</name>
+   </variable>
+   <variable>
+      <defaultValue>'Company has not been selected.'</defaultValue>
+      <description></description>
+      <id>c4998264-c412-4461-94d0-e8a10a4b9b47</id>
+      <masked>false</masked>
+      <name>expectedMessage</name>
+   </variable>
+   <variable>
+      <defaultValue>'Instant Noodles'</defaultValue>
+      <description></description>
+      <id>f8da942a-463a-49f0-8d85-ca60b18b8dea</id>
+      <masked>false</masked>
+      <name>commodity</name>
+   </variable>
+</TestCaseEntity>

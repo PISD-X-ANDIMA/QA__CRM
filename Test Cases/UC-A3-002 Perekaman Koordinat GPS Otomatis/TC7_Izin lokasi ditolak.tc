@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC-A3-002 Perekaman Koordinat GPS Otomatis | Skenario 2: BF → E1 | Expected: Peringatan kendala GPS + tombol Coba Lagi | Ref: FR-A3-006 (FR-A3-006.3 s.d. FR-A3-006.6), TR-A3-004</description>
+   <name>TC7_Izin lokasi ditolak</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>211951fc-8b39-40fd-ab3a-9320ce89f437</testCaseGuid>
+   <variable>
+      <defaultValue>'https://andima-crm-bersatu-67.vercel.app'</defaultValue>
+      <description></description>
+      <id>376731b6-79fb-4505-9aa6-4a2b6432ff77</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria@andima.co.id'</defaultValue>
+      <description></description>
+      <id>c2b8545a-95ae-413a-93b7-0f62195c7e51</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria321*!'</defaultValue>
+      <description></description>
+      <id>646642a5-98a8-4348-835a-af72b9905eb7</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'TC7'</defaultValue>
+      <description></description>
+      <id>8312ddbe-3e4e-448f-acb2-14b59118c116</id>
+      <masked>false</masked>
+      <name>tcId</name>
+   </variable>
+   <variable>
+      <defaultValue>'JOB-2612-0004'</defaultValue>
+      <description></description>
+      <id>a366cf29-538c-4879-b9b0-28b704265bc7</id>
+      <masked>false</masked>
+      <name>jobNumber</name>
+   </variable>
+   <variable>
+      <defaultValue>false</defaultValue>
+      <description></description>
+      <id>51bf42c4-26e7-4245-8634-d2b4659d6486</id>
+      <masked>false</masked>
+      <name>gpsAllowed</name>
+   </variable>
+   <variable>
+      <defaultValue>-6.104</defaultValue>
+      <description></description>
+      <id>283e2f7e-b9fb-46db-8c26-66c7f4e29b74</id>
+      <masked>false</masked>
+      <name>latitude</name>
+   </variable>
+   <variable>
+      <defaultValue>106.88</defaultValue>
+      <description></description>
+      <id>04d4cff3-fc03-4689-a31a-7556e95685c7</id>
+      <masked>false</masked>
+      <name>longitude</name>
+   </variable>
+   <variable>
+      <defaultValue>'Izin lokasi ditolak'</defaultValue>
+      <description></description>
+      <id>b8fbebc2-c519-406f-864c-6254b752eaec</id>
+      <masked>false</masked>
+      <name>expectedMessage</name>
+   </variable>
+   <variable>
+      <defaultValue>'Instant Noodles'</defaultValue>
+      <description></description>
+      <id>f308b901-554f-42f6-a836-e29292b21aef</id>
+      <masked>false</masked>
+      <name>commodity</name>
+   </variable>
+</TestCaseEntity>

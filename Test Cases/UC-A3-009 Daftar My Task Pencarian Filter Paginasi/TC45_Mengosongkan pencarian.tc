@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC-A3-009 Daftar My Task: Pencarian, Filter Tab Status, dan Paginasi | Skenario 5: BF → A1 → A3 | Expected: Daftar kembali seperti semula | Ref: FR-A3-005 (FR-A3-005.1 s.d. FR-A3-005.6), TR-A3-002</description>
+   <name>TC45_Mengosongkan pencarian</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>86067aed-43d7-49bc-9ca8-2533f4fe9156</testCaseGuid>
+   <variable>
+      <defaultValue>'https://andima-crm-bersatu-67.vercel.app'</defaultValue>
+      <description></description>
+      <id>6b771c97-3b2d-4309-b589-3822755ee829</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria@andima.co.id'</defaultValue>
+      <description></description>
+      <id>4cedd247-dab4-403e-a21f-59c987a9fdeb</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria321*!'</defaultValue>
+      <description></description>
+      <id>1739129c-d6d1-42fd-b2b3-c323ee19ac41</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'TC45'</defaultValue>
+      <description></description>
+      <id>e720ef9f-ac3d-4ee8-a1d6-97d7f9c515b9</id>
+      <masked>false</masked>
+      <name>tcId</name>
+   </variable>
+   <variable>
+      <defaultValue>'zzzz-tidak-ada'</defaultValue>
+      <description></description>
+      <id>2fd6f6db-4ab6-4067-8297-6e94fbe9df35</id>
+      <masked>false</masked>
+      <name>keyword</name>
+   </variable>
+</TestCaseEntity>

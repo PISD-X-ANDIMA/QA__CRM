@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC-A3-002 Perekaman Koordinat GPS Otomatis | Skenario 1: BF | Expected: Koordinat &amp; timestamp tampil otomatis, tidak bisa diubah | Ref: FR-A3-006 (FR-A3-006.3 s.d. FR-A3-006.6), TR-A3-004</description>
+   <name>TC6_GPS diizinkan</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4af21a10-35bd-4aff-9e0a-d96c665b881a</testCaseGuid>
+   <variable>
+      <defaultValue>'https://andima-crm-bersatu-67.vercel.app'</defaultValue>
+      <description></description>
+      <id>8a5c1493-b097-442d-839d-89733e1b334d</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria@andima.co.id'</defaultValue>
+      <description></description>
+      <id>3e2e8eed-5c41-4d49-b428-ca862db4d02a</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria321*!'</defaultValue>
+      <description></description>
+      <id>4e227347-d9de-4e93-9eab-bff2e627cebb</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'TC6'</defaultValue>
+      <description></description>
+      <id>33905c98-e65a-4212-ad00-ad49e23e6763</id>
+      <masked>false</masked>
+      <name>tcId</name>
+   </variable>
+   <variable>
+      <defaultValue>'JOB-2612-0004'</defaultValue>
+      <description></description>
+      <id>a5172ede-ab56-4576-a883-63900a458313</id>
+      <masked>false</masked>
+      <name>jobNumber</name>
+   </variable>
+   <variable>
+      <defaultValue>true</defaultValue>
+      <description></description>
+      <id>3d26daa2-e4c0-40df-953f-f1670439a87b</id>
+      <masked>false</masked>
+      <name>gpsAllowed</name>
+   </variable>
+   <variable>
+      <defaultValue>-6.104</defaultValue>
+      <description></description>
+      <id>5b626330-abbf-4c6b-8750-f81eb56d9175</id>
+      <masked>false</masked>
+      <name>latitude</name>
+   </variable>
+   <variable>
+      <defaultValue>106.88</defaultValue>
+      <description></description>
+      <id>fcf2fe23-e90a-47d9-a0d6-a6de88532fa8</id>
+      <masked>false</masked>
+      <name>longitude</name>
+   </variable>
+   <variable>
+      <defaultValue>'Instant Noodles'</defaultValue>
+      <description></description>
+      <id>c57f59eb-9e36-40ec-a21a-c30729e701d3</id>
+      <masked>false</masked>
+      <name>commodity</name>
+   </variable>
+</TestCaseEntity>

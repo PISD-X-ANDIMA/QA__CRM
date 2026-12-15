@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC-A3-001 Memulai Tugas dan Memilih Data Referensi Pekerjaan | Skenario 3: BF → A1 | Expected: Kelima data berganti sesuai opsi baru | Ref: FR-A3-005 (FR-A3-005.2, FR-A3-005.7 s.d. FR-A3-005.9), TR-A3-002, TR-A3-003</description>
+   <name>TC3_Mengganti opsi pekerjaan</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3d883302-958c-4069-805e-c5d34af274fe</testCaseGuid>
+   <variable>
+      <defaultValue>'https://andima-crm-bersatu-67.vercel.app'</defaultValue>
+      <description></description>
+      <id>51b12cad-40a2-4dcc-a248-9e6f00863816</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria@andima.co.id'</defaultValue>
+      <description></description>
+      <id>ab78dcc0-1876-45f7-8491-43c6e6da3008</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria321*!'</defaultValue>
+      <description></description>
+      <id>79277b8e-f830-493d-9de8-cd787576d385</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'TC3'</defaultValue>
+      <description></description>
+      <id>51595a5f-87ab-476f-9110-158767e59933</id>
+      <masked>false</masked>
+      <name>tcId</name>
+   </variable>
+   <variable>
+      <defaultValue>'JOB-2612-0004'</defaultValue>
+      <description></description>
+      <id>3d424086-d037-4b28-a6ab-95e248dff0e4</id>
+      <masked>false</masked>
+      <name>jobNumber</name>
+   </variable>
+   <variable>
+      <defaultValue>'PT Borneo Sentosa Cargo'</defaultValue>
+      <description></description>
+      <id>c9eafd99-aee5-4bc2-99dd-44a0f775c240</id>
+      <masked>false</masked>
+      <name>company2</name>
+   </variable>
+   <variable>
+      <defaultValue>'Satya Nugraha'</defaultValue>
+      <description></description>
+      <id>36b8a66f-1162-40ac-8435-7cef4843c0d5</id>
+      <masked>false</masked>
+      <name>salesExecutive2</name>
+   </variable>
+</TestCaseEntity>

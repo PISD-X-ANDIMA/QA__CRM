@@ -1,0 +1,6 @@
+.DS_Store
+~$*
+Reports/
+bin/
+Libs/S*.groovy
+Libs/TempTestCase*

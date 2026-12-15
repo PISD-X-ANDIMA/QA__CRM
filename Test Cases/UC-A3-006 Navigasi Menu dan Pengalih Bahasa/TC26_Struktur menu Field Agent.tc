@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC-A3-006 Navigasi Menu dan Pengalih Bahasa EN/ID | Skenario 1: BF | Expected: Tepat 3 menu berurutan, tanpa Need Backup | Ref: FR-A3-001 (FR-A3-001.1 s.d. FR-A3-001.8), TR-A3-001</description>
+   <name>TC26_Struktur menu Field Agent</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ffb4327e-4398-436d-a196-a48f099c0b81</testCaseGuid>
+   <variable>
+      <defaultValue>'https://andima-crm-bersatu-67.vercel.app'</defaultValue>
+      <description></description>
+      <id>42e46774-9061-4b9f-adac-0e38e368b66e</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria@andima.co.id'</defaultValue>
+      <description></description>
+      <id>344abda9-3d54-4b69-a244-c5868d59725d</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria321*!'</defaultValue>
+      <description></description>
+      <id>8d951eec-5798-41ee-a723-7010ef5a617f</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'TC26'</defaultValue>
+      <description></description>
+      <id>9f89fc1d-b219-4ea1-b352-d51c681d6d9f</id>
+      <masked>false</masked>
+      <name>tcId</name>
+   </variable>
+   <variable>
+      <defaultValue>'Field Agent Dashboard,My Tasks?,Field Reports'</defaultValue>
+      <description></description>
+      <id>15d7b67b-6b9b-4a39-a2a2-28ba8e71551c</id>
+      <masked>false</masked>
+      <name>expectedMenus</name>
+   </variable>
+</TestCaseEntity>

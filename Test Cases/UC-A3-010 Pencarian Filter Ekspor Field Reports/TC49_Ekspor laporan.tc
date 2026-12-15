@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC-A3-010 Pencarian, Filter, dan Ekspor Field Reports | Skenario 4: BF → A3 | Expected: Tombol ekspor tersedia dan berfungsi | Ref: TR-A3-007, FR-A3-009.1</description>
+   <name>TC49_Ekspor laporan</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9f236fd2-28a3-4b68-9efa-251a78b0d52f</testCaseGuid>
+   <variable>
+      <defaultValue>'https://andima-crm-bersatu-67.vercel.app'</defaultValue>
+      <description></description>
+      <id>1a634a7b-21dc-454e-8597-438d121af95b</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria@andima.co.id'</defaultValue>
+      <description></description>
+      <id>9e3196de-43a3-43d1-9b57-90c4f2425ebf</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria321*!'</defaultValue>
+      <description></description>
+      <id>5249041f-6313-48ec-ab88-2e89127da5a8</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'TC49'</defaultValue>
+      <description></description>
+      <id>859fd7a6-537f-4973-a3e6-5df400903734</id>
+      <masked>false</masked>
+      <name>tcId</name>
+   </variable>
+</TestCaseEntity>

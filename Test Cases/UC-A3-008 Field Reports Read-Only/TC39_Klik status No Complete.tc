@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC-A3-008 Field Reports dan Worksheet Read-Only | Skenario 4: BF → A3 | Expected: Tidak ada pop-up | Ref: FR-A3-009 (FR-A3-009.1 s.d. FR-A3-009.6), TR-A3-007</description>
+   <name>TC39_Klik status No Complete</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>017e7e77-9ee5-444f-a693-eaa864706c47</testCaseGuid>
+   <variable>
+      <defaultValue>'https://andima-crm-bersatu-67.vercel.app'</defaultValue>
+      <description></description>
+      <id>2734a1aa-216b-42de-9097-59def217dd9f</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria@andima.co.id'</defaultValue>
+      <description></description>
+      <id>bf66be19-da51-4557-bb92-f99fc205df2e</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria321*!'</defaultValue>
+      <description></description>
+      <id>a075eab2-dc29-497e-a7d9-57668d6e1e2b</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'TC39'</defaultValue>
+      <description></description>
+      <id>3e99227a-3229-402e-a1d2-3204370e6626</id>
+      <masked>false</masked>
+      <name>tcId</name>
+   </variable>
+   <variable>
+      <defaultValue>1</defaultValue>
+      <description></description>
+      <id>e0b29cbe-9509-41c8-8ff4-4d9aba36e428</id>
+      <masked>false</masked>
+      <name>row</name>
+   </variable>
+</TestCaseEntity>

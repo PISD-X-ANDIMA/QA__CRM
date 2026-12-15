@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC-A3-006 Navigasi Menu dan Pengalih Bahasa EN/ID | Skenario 3: BF → A2 | Expected: Seluruh label berbahasa Indonesia, data tidak berubah | Ref: FR-A3-001 (FR-A3-001.1 s.d. FR-A3-001.8), TR-A3-001</description>
+   <name>TC28_Mengganti bahasa ke ID</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8d12db07-bd69-46da-a05e-f665c5df91a4</testCaseGuid>
+   <variable>
+      <defaultValue>'https://andima-crm-bersatu-67.vercel.app'</defaultValue>
+      <description></description>
+      <id>a850ca56-c463-4e86-b184-713603b3e2c8</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria@andima.co.id'</defaultValue>
+      <description></description>
+      <id>e5d4136b-0af9-4c89-95c3-f4e9cd82b1a8</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria321*!'</defaultValue>
+      <description></description>
+      <id>c0fd4826-24bb-4594-9f17-24e9e748c29e</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'TC28'</defaultValue>
+      <description></description>
+      <id>578a73bb-c0da-42ae-8f76-7b370a2d7818</id>
+      <masked>false</masked>
+      <name>tcId</name>
+   </variable>
+   <variable>
+      <defaultValue>'ID'</defaultValue>
+      <description></description>
+      <id>cb8d42d0-810c-4ce5-a22b-7474118deea1</id>
+      <masked>false</masked>
+      <name>language</name>
+   </variable>
+   <variable>
+      <defaultValue>'Dasbor Field Agent'</defaultValue>
+      <description></description>
+      <id>456c9d02-9583-4455-9472-9b8953a476c5</id>
+      <masked>false</masked>
+      <name>expectedTitle</name>
+   </variable>
+   <variable>
+      <defaultValue>['All Tasks', 'Assignments', 'Print / Export Report']</defaultValue>
+      <description></description>
+      <id>1a68b44d-4281-4125-aad6-e453bf0cac88</id>
+      <masked>false</masked>
+      <name>untranslated</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC-A3-007 Field Agent Dashboard (KPI, Donut Chart, Recent Jobs, Skeleton) | Skenario 1: BF | Expected: Lima kartu status tampil | Ref: FR-A3-002, FR-A3-003, FR-A3-004, FR-A3-001.9 s.d. FR-A3-001.11, TR-A3-001</description>
+   <name>TC31_Kartu KPI dashboard</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>558853e0-e082-4eb1-ada3-ffd5a08e9f39</testCaseGuid>
+   <variable>
+      <defaultValue>'https://andima-crm-bersatu-67.vercel.app'</defaultValue>
+      <description></description>
+      <id>39c0318c-4272-4b0e-a729-3d5b8f16b297</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria@andima.co.id'</defaultValue>
+      <description></description>
+      <id>2d8884bc-1bd8-4318-8596-4d860440b44b</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria321*!'</defaultValue>
+      <description></description>
+      <id>b015a198-b9cd-4373-9a92-ec866e7e0dcb</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'TC31'</defaultValue>
+      <description></description>
+      <id>4e4d6cc1-7fe2-4371-9484-bcdaee2a6f5d</id>
+      <masked>false</masked>
+      <name>tcId</name>
+   </variable>
+   <variable>
+      <defaultValue>['Total Task', 'Task Assigned', 'Task In Progress', 'Task Completed', 'Task Has Issue']</defaultValue>
+      <description></description>
+      <id>f1cebafa-134a-4ab4-8996-da0e732fcf26</id>
+      <masked>false</masked>
+      <name>cards</name>
+   </variable>
+</TestCaseEntity>

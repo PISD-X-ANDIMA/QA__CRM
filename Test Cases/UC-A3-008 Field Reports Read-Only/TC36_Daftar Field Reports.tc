@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC-A3-008 Field Reports dan Worksheet Read-Only | Skenario 1: BF | Expected: Kolom sesuai urutan FR, Sales Executive terisi | Ref: FR-A3-009 (FR-A3-009.1 s.d. FR-A3-009.6), TR-A3-007</description>
+   <name>TC36_Daftar Field Reports</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0037e794-3225-4ba8-b006-cfc64c658340</testCaseGuid>
+   <variable>
+      <defaultValue>'https://andima-crm-bersatu-67.vercel.app'</defaultValue>
+      <description></description>
+      <id>b4830def-962b-43cf-a7f2-aa555a1cc952</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria@andima.co.id'</defaultValue>
+      <description></description>
+      <id>28e05902-f2ef-4e46-85ce-ac6ffc95c4c3</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria321*!'</defaultValue>
+      <description></description>
+      <id>e37e0805-2eb1-44d5-b810-046331a1f134</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'TC36'</defaultValue>
+      <description></description>
+      <id>7b58170c-6d31-42a1-afe1-98198c8a90a8</id>
+      <masked>false</masked>
+      <name>tcId</name>
+   </variable>
+   <variable>
+      <defaultValue>'Sales Executive,Job Number,Customer,Origin,Destination,Status,Detail'</defaultValue>
+      <description></description>
+      <id>d06bf032-56cf-4133-b47b-9d5ca3b91157</id>
+      <masked>false</masked>
+      <name>expectedColumns</name>
+   </variable>
+</TestCaseEntity>

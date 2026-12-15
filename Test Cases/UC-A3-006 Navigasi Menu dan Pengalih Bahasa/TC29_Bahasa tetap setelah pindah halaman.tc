@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC-A3-006 Navigasi Menu dan Pengalih Bahasa EN/ID | Skenario 4: BF → A2 → A3 | Expected: Bahasa ID tetap dipakai | Ref: FR-A3-001 (FR-A3-001.1 s.d. FR-A3-001.8), TR-A3-001</description>
+   <name>TC29_Bahasa tetap setelah pindah halaman</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c40a43e5-06af-4cd4-875d-5929388bba04</testCaseGuid>
+   <variable>
+      <defaultValue>'https://andima-crm-bersatu-67.vercel.app'</defaultValue>
+      <description></description>
+      <id>a5dcf4a8-1e1b-4870-8575-13f2fb937a70</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria@andima.co.id'</defaultValue>
+      <description></description>
+      <id>4273dc38-80bc-4178-9f60-1cfa4cc6d24e</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria321*!'</defaultValue>
+      <description></description>
+      <id>4d985640-426b-443d-9666-0a4557e506a5</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'TC29'</defaultValue>
+      <description></description>
+      <id>7eb7a447-45e4-4af8-bd3c-3f11525ee4c3</id>
+      <masked>false</masked>
+      <name>tcId</name>
+   </variable>
+   <variable>
+      <defaultValue>'ID'</defaultValue>
+      <description></description>
+      <id>d41b9bac-f2f1-45fb-9220-7acd131820b2</id>
+      <masked>false</masked>
+      <name>language</name>
+   </variable>
+   <variable>
+      <defaultValue>'Tugas Saya'</defaultValue>
+      <description></description>
+      <id>1ddf36e3-a521-4485-923d-9e9eb95932f3</id>
+      <masked>false</masked>
+      <name>expectedTitle</name>
+   </variable>
+</TestCaseEntity>

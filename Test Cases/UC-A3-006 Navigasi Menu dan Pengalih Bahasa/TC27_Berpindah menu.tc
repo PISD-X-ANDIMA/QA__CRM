@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC-A3-006 Navigasi Menu dan Pengalih Bahasa EN/ID | Skenario 2: BF → A1 | Expected: Rute berganti tanpa reload, sorotan berpindah | Ref: FR-A3-001 (FR-A3-001.1 s.d. FR-A3-001.8), TR-A3-001</description>
+   <name>TC27_Berpindah menu</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>13634d55-48cc-4dcc-b0b7-2767d781f00c</testCaseGuid>
+   <variable>
+      <defaultValue>'https://andima-crm-bersatu-67.vercel.app'</defaultValue>
+      <description></description>
+      <id>559acd3a-82d5-416c-b0dd-71817864ba9e</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria@andima.co.id'</defaultValue>
+      <description></description>
+      <id>0334e3ec-db3c-465e-8879-802ba8d3e558</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria321*!'</defaultValue>
+      <description></description>
+      <id>b41a3e73-3ca0-4a1f-8f32-6adfeb48a2b5</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'TC27'</defaultValue>
+      <description></description>
+      <id>440d5585-df5e-47ef-a567-6089157c92cc</id>
+      <masked>false</masked>
+      <name>tcId</name>
+   </variable>
+   <variable>
+      <defaultValue>'My Tasks'</defaultValue>
+      <description></description>
+      <id>3ae5d207-4e33-4b9f-bbbb-c8a4dc01a53e</id>
+      <masked>false</masked>
+      <name>menuTarget</name>
+   </variable>
+</TestCaseEntity>

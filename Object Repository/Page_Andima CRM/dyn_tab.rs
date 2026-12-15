@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>dyn_tab</name>
+   <tag></tag>
+   <elementGuidId>3f9da4eb-358d-4dc3-a2e7-df8ca3afa669</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//main//button[starts-with(normalize-space(),'${tab}')][not(ancestor::tbody)]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//main//button[starts-with(normalize-space(),'${tab}')][not(ancestor::tbody)]</value>
+   </webElementProperties>
+</WebElementEntity>

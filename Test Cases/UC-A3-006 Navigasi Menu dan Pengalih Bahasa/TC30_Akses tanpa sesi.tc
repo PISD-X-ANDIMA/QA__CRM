@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC-A3-006 Navigasi Menu dan Pengalih Bahasa EN/ID | Skenario 5: BF → E1 | Expected: Diarahkan ke halaman login | Ref: FR-A3-001 (FR-A3-001.1 s.d. FR-A3-001.8), TR-A3-001</description>
+   <name>TC30_Akses tanpa sesi</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>723541ff-7556-4c88-811c-6565ea10e081</testCaseGuid>
+   <variable>
+      <defaultValue>'https://andima-crm-bersatu-67.vercel.app'</defaultValue>
+      <description></description>
+      <id>7290a0f5-c73e-4689-bad8-a319e323447c</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria@andima.co.id'</defaultValue>
+      <description></description>
+      <id>043b5cd1-e66f-41f7-a59d-84aac7c165e9</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria321*!'</defaultValue>
+      <description></description>
+      <id>5e4e7bee-0010-44c3-ace7-ee79344d59fe</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'TC30'</defaultValue>
+      <description></description>
+      <id>9b52d84a-d675-4b4e-8ceb-d31d891cda46</id>
+      <masked>false</masked>
+      <name>tcId</name>
+   </variable>
+   <variable>
+      <defaultValue>'/dashboard/field-agent?tab=dashboard'</defaultValue>
+      <description></description>
+      <id>108e5db7-1402-4181-8ef7-2d4e4c9a84f1</id>
+      <masked>false</masked>
+      <name>protectedPath</name>
+   </variable>
+</TestCaseEntity>

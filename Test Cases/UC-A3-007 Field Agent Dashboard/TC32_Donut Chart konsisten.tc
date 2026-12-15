@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC-A3-007 Field Agent Dashboard (KPI, Donut Chart, Recent Jobs, Skeleton) | Skenario 2: BF → A1 | Expected: Segmen dan persentase sama dengan kartu | Ref: FR-A3-002, FR-A3-003, FR-A3-004, FR-A3-001.9 s.d. FR-A3-001.11, TR-A3-001</description>
+   <name>TC32_Donut Chart konsisten</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4e1ff8a3-70e0-4a1b-867d-bc2e89c8d80e</testCaseGuid>
+   <variable>
+      <defaultValue>'https://andima-crm-bersatu-67.vercel.app'</defaultValue>
+      <description></description>
+      <id>2d51bffd-bc19-4f17-a5be-d972501a96e5</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria@andima.co.id'</defaultValue>
+      <description></description>
+      <id>82700a7d-6fc9-459e-b4b3-bf67267be630</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria321*!'</defaultValue>
+      <description></description>
+      <id>24cda35a-57d7-4552-b3e1-9589ca005af1</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'TC32'</defaultValue>
+      <description></description>
+      <id>5e0564d4-68fd-4fff-be83-27c9b51d1b4e</id>
+      <masked>false</masked>
+      <name>tcId</name>
+   </variable>
+</TestCaseEntity>

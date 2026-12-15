@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC-A3-010 Pencarian, Filter, dan Ekspor Field Reports | Skenario 5: BF → A1 → E1 | Expected: Empty state; ekspor dan paginasi disembunyikan | Ref: TR-A3-007, FR-A3-009.1</description>
+   <name>TC50_Pencarian tanpa hasil</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ea5b6cd8-9247-457e-ab7e-8154da0253ca</testCaseGuid>
+   <variable>
+      <defaultValue>'https://andima-crm-bersatu-67.vercel.app'</defaultValue>
+      <description></description>
+      <id>bf26c16f-9973-4797-9947-63e96ea82773</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria@andima.co.id'</defaultValue>
+      <description></description>
+      <id>a18a1d3b-80ab-4fee-8fc5-11ea3539fb9f</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria321*!'</defaultValue>
+      <description></description>
+      <id>adef2fd7-b827-4779-8b47-17a807f608ce</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'TC50'</defaultValue>
+      <description></description>
+      <id>aa493619-74c4-44ef-b3e6-83495d461ec5</id>
+      <masked>false</masked>
+      <name>tcId</name>
+   </variable>
+   <variable>
+      <defaultValue>'zzzz-tidak-ada'</defaultValue>
+      <description></description>
+      <id>dbc3190f-cab2-4101-a01e-42995e06656b</id>
+      <masked>false</masked>
+      <name>keyword</name>
+   </variable>
+   <variable>
+      <defaultValue>'Tidak ada data pekerjaan yang cocok'</defaultValue>
+      <description></description>
+      <id>6b6efbc7-103d-494a-9c2d-fb33a34d4857</id>
+      <masked>false</masked>
+      <name>emptyMessage</name>
+   </variable>
+</TestCaseEntity>

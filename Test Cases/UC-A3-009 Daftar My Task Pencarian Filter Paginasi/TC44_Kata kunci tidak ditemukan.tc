@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC-A3-009 Daftar My Task: Pencarian, Filter Tab Status, dan Paginasi | Skenario 4: BF → E1 | Expected: Pesan data tidak ditemukan, paginasi disembunyikan | Ref: FR-A3-005 (FR-A3-005.1 s.d. FR-A3-005.6), TR-A3-002</description>
+   <name>TC44_Kata kunci tidak ditemukan</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3ec88148-82d7-436b-b3d1-8b90ce94c7f3</testCaseGuid>
+   <variable>
+      <defaultValue>'https://andima-crm-bersatu-67.vercel.app'</defaultValue>
+      <description></description>
+      <id>106d1a70-2dd4-4c1a-836e-f5188208047e</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria@andima.co.id'</defaultValue>
+      <description></description>
+      <id>24c815b2-93d8-45c0-99af-454ac05cbc2e</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria321*!'</defaultValue>
+      <description></description>
+      <id>7cb86ccc-d61a-4a89-9dcd-61b37940709f</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'TC44'</defaultValue>
+      <description></description>
+      <id>0972f9af-3f57-46f9-975f-ff99240ce673</id>
+      <masked>false</masked>
+      <name>tcId</name>
+   </variable>
+   <variable>
+      <defaultValue>'zzzz-tidak-ada'</defaultValue>
+      <description></description>
+      <id>6da4ce75-7af4-4469-9229-d53f08894335</id>
+      <masked>false</masked>
+      <name>keyword</name>
+   </variable>
+   <variable>
+      <defaultValue>'Tidak ada data pekerjaan yang cocok'</defaultValue>
+      <description></description>
+      <id>15fba334-0dfa-4829-a9e6-59aadfa74ab1</id>
+      <masked>false</masked>
+      <name>emptyMessage</name>
+   </variable>
+</TestCaseEntity>

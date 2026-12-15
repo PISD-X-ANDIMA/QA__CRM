@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC-A3-009 Daftar My Task: Pencarian, Filter Tab Status, dan Paginasi | Skenario 3: BF → A2 | Expected: Empat tab tersedia, baris sesuai status | Ref: FR-A3-005 (FR-A3-005.1 s.d. FR-A3-005.6), TR-A3-002</description>
+   <name>TC43_Menyaring dengan tab status</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7ecfc322-58e1-422a-9e04-1fcaf39df0d7</testCaseGuid>
+   <variable>
+      <defaultValue>'https://andima-crm-bersatu-67.vercel.app'</defaultValue>
+      <description></description>
+      <id>63087915-89fa-4b03-9207-610e0ddd00f0</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria@andima.co.id'</defaultValue>
+      <description></description>
+      <id>2256afc8-a184-4071-bde9-9cbd705b0637</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria321*!'</defaultValue>
+      <description></description>
+      <id>ecfa0c51-d70b-4e96-a92a-52a5e411f274</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'TC43'</defaultValue>
+      <description></description>
+      <id>d5f374ce-0b4d-4a8a-a8bc-fdb007ec3a75</id>
+      <masked>false</masked>
+      <name>tcId</name>
+   </variable>
+   <variable>
+      <defaultValue>['Assigned', 'In Progress', 'Completed', 'Has Issue']</defaultValue>
+      <description></description>
+      <id>8bb68fc9-0d0a-426e-8834-b7d37197828b</id>
+      <masked>false</masked>
+      <name>tabs</name>
+   </variable>
+</TestCaseEntity>

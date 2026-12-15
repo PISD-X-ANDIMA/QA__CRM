@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>UC-A3-010 Pencarian, Filter, dan Ekspor Field Reports | Skenario 3: BF → A2 | Expected: Kontrol filter tersedia dan menyaring laporan | Ref: TR-A3-007, FR-A3-009.1</description>
+   <name>TC48_Filter status dan rentang tanggal</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d82a7ef2-5b5b-413d-9c4c-12a8b462d480</testCaseGuid>
+   <variable>
+      <defaultValue>'https://andima-crm-bersatu-67.vercel.app'</defaultValue>
+      <description></description>
+      <id>ac55ba8a-96c4-4b1b-99e7-b17fb9bb3f80</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria@andima.co.id'</defaultValue>
+      <description></description>
+      <id>99cf729d-bdc2-4e51-b1c0-2ef8a6d7bb7e</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'maria321*!'</defaultValue>
+      <description></description>
+      <id>94d3ad0a-def4-4841-9800-045bdb070f50</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'TC48'</defaultValue>
+      <description></description>
+      <id>1af70c7e-13bd-418e-8abe-4138e8057d14</id>
+      <masked>false</masked>
+      <name>tcId</name>
+   </variable>
+</TestCaseEntity>
