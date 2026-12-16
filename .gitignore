@@ -4,3 +4,14 @@ Reports/
 bin/
 Libs/S*.groovy
 Libs/TempTestCase*
+
+.settings/
+Checkpoints/
+Data Files/
+Libs/
+Screenshots/
+Test Suites/
+.classpath
+.project
+README.md
+README_CARA_PAKAI.txt
